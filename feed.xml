@@ -5,7 +5,15 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:29:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:03:25 +0000</lastBuildDate>
+    <item>
+      <title>Com inclusão de nova área, IPCA e INPC atualizam suas cestas</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html</link>
+      <description>A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema Nacional de Índices de Preços ao Consumidor (SNIPC), ...</description>
+      <category>Politica Monetaria</category>
+      <guid>3a820e0c542216b3</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>EXTRATOS DE ATA DA REUNIÃO DO COLEGIADO Nº 21 DE 04.08.2026</title>
       <link>http://www.cvm.gov.br/decisoes/2026/20260804_R1.html</link>
@@ -397,14 +405,6 @@
       <category>Politica Monetaria</category>
       <guid>49f8722d312eb946</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Valor de produção da silvicultura e da extração vegetal cresce 6,7% e soma R$ 47,9 bilhões</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48118-valor-de-producao-da-silvicultura-e-da-extracao-vegetal-cresce-6-7-e-soma-r-47-9-bilhoes.html</link>
-      <description>A área estimada de florestas plantadas totalizou 10,4 milhões de hectares em 2025 - Foto: Licia Rubinstein/Agência IBGE Notícias O valor da produção florestal atingiu em 2025 o recorde de R$ 47,9 bilhões, com alta de 6,7% em relação ao ano anterior e produção em 4.889 municípios....</description>
-      <category>Resultado Financeiro</category>
-      <guid>0575bbcecb389c70</guid>
-      <pubDate>Thu, 24 Sep 2026 10:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

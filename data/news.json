@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-11-30T02:29:52.900482+00:00",
-  "total": 295,
+  "updated_at": "2026-11-30T13:03:25.408088+00:00",
+  "total": 296,
   "items": [
+    {
+      "id": "3a820e0c542216b3",
+      "title": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
+      "summary": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema Nacional de Índices de Preços ao Consumidor (SNIPC), ...",
+      "category": "Politica Monetaria",
+      "relevance": "alta",
+      "keywords": [
+        "ipca",
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "collected_at": "2026-11-30T13:03:11.679900+00:00"
+    },
     {
       "id": "e6d5067d0c8c19cc",
       "title": "EXTRATOS DE ATA DA REUNIÃO DO COLEGIADO Nº 21 DE 04.08.2026",
