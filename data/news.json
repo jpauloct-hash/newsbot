@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-01T04:29:01.553982+00:00",
-  "total": 296,
+  "updated_at": "2026-12-01T23:31:35.161336+00:00",
+  "total": 297,
   "items": [
+    {
+      "id": "d142e85dce559975",
+      "title": "Consulta Pública SDM 03/2025",
+      "summary": "<p><span style=\"color: rgb(23, 41, 56); font-family: arial; font-size: 14px;\">Alterações normativas relacionadas às ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados.</span><...",
+      "category": "Regulatorio",
+      "relevance": "media",
+      "keywords": [],
+      "source_id": "cvm_audiencias",
+      "source_name": "CVM — Audiências Públicas",
+      "url": "http://www.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0325.html",
+      "published_at": "2026-12-01T13:14:23+00:00",
+      "collected_at": "2026-12-01T23:31:33.922063+00:00"
+    },
     {
       "id": "3a820e0c542216b3",
       "title": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",

@@ -5,7 +5,15 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:29:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:31:35 +0000</lastBuildDate>
+    <item>
+      <title>Consulta Pública SDM 03/2025</title>
+      <link>http://www.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0325.html</link>
+      <description>&lt;p&gt;&lt;span style="color: rgb(23, 41, 56); font-family: arial; font-size: 14px;"&gt;Alterações normativas relacionadas às ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados.&lt;/span&gt;&lt;...</description>
+      <category>Regulatorio</category>
+      <guid>d142e85dce559975</guid>
+      <pubDate>Tue, 01 Dec 2026 13:14:23 +0000</pubDate>
+    </item>
     <item>
       <title>Com inclusão de nova área, IPCA e INPC atualizam suas cestas</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html</link>
@@ -396,14 +404,6 @@
       <description>O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,70% em setembro, ficando 1,10 ponto percentual (p.p.) acima da taxa de agosto (-0,40%). O IPCA-E, que se constitui no IPCA-15 acumulado trimestralmente, ficou em 0,36%, abaixo da taxa de 0,67% registrada em igu...</description>
       <category>Politica Monetaria</category>
       <guid>4d85a9dec2110a46</guid>
-      <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O IPCA-15 é de 0,70% em setembro</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48134-o-ipca-15-e-de-0-70-em-setembro.html</link>
-      <description>O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,70% em setembro, ficando 1,10 ponto percentual (p.p.) acima da taxa de agosto (-0,40%). O IPCA-E, que se constitui no IPCA-15 acumulado trimestralmente, ficou em 0,36%, abaixo da taxa de 0,67% registrada em igu...</description>
-      <category>Politica Monetaria</category>
-      <guid>49f8722d312eb946</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
