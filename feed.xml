@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:32:27 +0000</lastBuildDate>
+    <item>
+      <title>PIB varia -0,4% no terceiro trimestre de 2026</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html</link>
+      <description>No terceiro trimestre de 2026, o Produto Interno Bruto (PIB) recuou 0,4% frente ao segundo trimestre de 2026, na série com ajuste sazonal. Pela ótica da produção, houve resultados positivos na Agropecuária (0,6%) e na Indústria (1,0%), enquanto os Serviços recuaram 0,4%. O result...</description>
+      <category>Resultado Financeiro</category>
+      <guid>509f239cad52591e</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html</link>
+      <description>Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao segundo trimestre, na série com ajuste sazonal. É a pri...</description>
+      <category>Resultado Financeiro</category>
+      <guid>9c2fca94ee024a2d</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Consulta Pública SDM 03/2025</title>
       <link>http://www.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0325.html</link>
@@ -389,22 +405,6 @@
       <category>Operacional</category>
       <guid>c5cba8261763bce9</guid>
       <pubDate>Wed, 30 Sep 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ATA DA REUNIÃO DO COLEGIADO Nº 26 DE 22.07.2025</title>
-      <link>http://www.cvm.gov.br/decisoes/2025/20250722_R1.html</link>
-      <description>&lt;p&gt;Tipo: Ordinária&lt;/p&gt; &lt;p&gt;Participantes:&lt;/p&gt; &lt;p&gt;&lt;p&gt;&lt;strong&gt;&amp;bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &amp;ndash; PRESIDENTE EM EXERCÍCIO&lt;/strong&gt;&lt;br /&gt; &lt;strong&gt;&amp;bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &amp;ndash; DIRETOR&amp;nbsp;&lt;/strong&gt;&lt;sup&gt;&lt;strong&gt;(1)&lt;/strong&gt;&lt;/sup&gt;&lt;br /&gt; &lt;stron...</description>
-      <category>Regulatorio</category>
-      <guid>bad65bd34378e0fe</guid>
-      <pubDate>Mon, 28 Sep 2026 20:19:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>IPCA-15 é de 0,70% em setembro</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48134-o-ipca-15-e-de-0-70-em-setembro.html</link>
-      <description>O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,70% em setembro, ficando 1,10 ponto percentual (p.p.) acima da taxa de agosto (-0,40%). O IPCA-E, que se constitui no IPCA-15 acumulado trimestralmente, ficou em 0,36%, abaixo da taxa de 0,67% registrada em igu...</description>
-      <category>Politica Monetaria</category>
-      <guid>4d85a9dec2110a46</guid>
-      <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
