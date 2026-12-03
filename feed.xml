@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:32:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:53:49 +0000</lastBuildDate>
+    <item>
+      <title>Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html</link>
+      <description>Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano. Os dados são da Pesquisa Industrial Mensal (PIM), di...</description>
+      <category>Operacional</category>
+      <guid>b2f7270f7b0c21bb</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Produção industrial varia -0,2% em outubro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html</link>
+      <description>Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%. Em relação a outubro de 2025, o total da indústria recuou 2...</description>
+      <category>Operacional</category>
+      <guid>3c3c1d99ffe9f19a</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>PIB varia -0,4% no terceiro trimestre de 2026</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html</link>
@@ -389,22 +405,6 @@
       <category>Regulatorio</category>
       <guid>e65d9ae0fed3cc2b</guid>
       <pubDate>Wed, 30 Sep 2026 13:04:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Índice de Preços ao Produtor (IPP) é de 0,36% em agosto</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48162-indice-de-precos-ao-produtor-ipp-e-de-0-36-em-agosto.html</link>
-      <description>Em agosto de 2026, os preços da indústria geral, que engloba as indústrias extrativas e de transformação, variaram 0,36% frente a julho de 2026, revertendo o sinal da variação de julho/2026 frente a junho/2026 (-0,83%). Período Taxa (%) Agosto de 2026 0,36 Julho de 2026 -0,83 Ago...</description>
-      <category>Fiscal</category>
-      <guid>dc49e9664c6259b7</guid>
-      <pubDate>Wed, 30 Sep 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rebanho bovino cai para 234,3 milhões de cabeças em 2025, o menor em três anos</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48159-rebanho-bovino-cai-para-234-3-milhoes-de-cabecas-em-2025-o-menor-em-tres-anos.html</link>
-      <description>Efetivo bovino caiu pelo segundo ano seguido; São Félix do Xingu (PA) segue com o maior rebanho (2,7 milhões de cabeças) - Foto: Licia Rubinstein/Agência IBGE Notícias O rebanho bovino diminuiu 1,7% em 2025, na comparação com 2024, na segunda queda anual consecutiva. A quantidade...</description>
-      <category>Operacional</category>
-      <guid>c5cba8261763bce9</guid>
-      <pubDate>Wed, 30 Sep 2026 10:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

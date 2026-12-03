@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-02T20:32:27.451801+00:00",
-  "total": 299,
+  "updated_at": "2026-12-03T20:53:49.697340+00:00",
+  "total": 300,
   "items": [
+    {
+      "id": "b2f7270f7b0c21bb",
+      "title": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+      "summary": "Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano. Os dados são da Pesquisa Industrial Mensal (PIM), di...",
+      "category": "Operacional",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "produção industrial"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "collected_at": "2026-12-03T20:53:44.740865+00:00"
+    },
+    {
+      "id": "3c3c1d99ffe9f19a",
+      "title": "Produção industrial varia -0,2% em outubro",
+      "summary": "Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%. Em relação a outubro de 2025, o total da indústria recuou 2...",
+      "category": "Operacional",
+      "relevance": "alta",
+      "keywords": [
+        "produção industrial"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "collected_at": "2026-12-03T20:53:39.899154+00:00"
+    },
     {
       "id": "509f239cad52591e",
       "title": "PIB varia -0,4% no terceiro trimestre de 2026",
@@ -4461,27 +4492,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46445-segundo-dia-do-workshop-de-experiencias-de-censos-de-populacao-em-situacao-de-rua-e-marcado-pela-troca-de-informacoes-e-vivencias-municipais.html",
       "published_at": "2026-04-15T12:52:18+00:00",
       "collected_at": "2026-04-15T17:07:18.794762+00:00"
-    },
-    {
-      "id": "8db9e6a44071a1c6",
-      "title": "BC e CVM fortalecem cooperação para o aprimoramento das informações de crédito no país",
-      "summary": "O Banco Central e a CVM firmaram um Acordo de Cooperação Técnica em 13 de abril para aprimorar o intercâmbio de informações sobre operações de crédito no país, consolidando e expandindo práticas já existentes desde 2012. A iniciativa busca uniformizar e ampliar o compartilhamento de dados de FIDCs, securitizadoras e outras entidades reguladas pela CVM junto ao Sistema de Informações de Créditos (SCR), fortalecendo a supervisão e a capacidade analítica na identificação de riscos de crédito. O acordo visa subsidiar políticas públicas de estabilidade financeira e macroprudencial.",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "Banco Central",
-        "CVM",
-        "Sistema de Informações de Créditos",
-        "cooperação técnica",
-        "estabilidade financeira",
-        "FIDCS",
-        "securitizadoras"
-      ],
-      "source_id": "bcb_notas",
-      "source_name": "Banco Central — Notas",
-      "url": "https://www.bcb.gov.br/detalhenoticia/21090/nota",
-      "published_at": "2026-04-13T20:30:07+00:00",
-      "collected_at": "2026-04-15T00:50:33.852319+00:00"
     }
   ]
 }
