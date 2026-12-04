@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-04T10:32:00.640870+00:00",
+  "updated_at": "2026-12-04T19:38:05.774432+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "6926b9e0f9b0918d",
+      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
+      "summary": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o menor patamar desde o início da série histórica da Pe...",
+      "category": "Operacional",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "collected_at": "2026-12-04T19:38:02.377302+00:00"
+    },
+    {
+      "id": "e327c2a155efb410",
+      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+      "summary": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025. - Foto: Pexels De acordo com a atualização das linhas de pobreza e extrema pobreza definidas pelo Banco Mundial, a proporção de brasileir...",
+      "category": "Operacional",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "collected_at": "2026-12-04T19:37:57.722448+00:00"
+    },
     {
       "id": "b2f7270f7b0c21bb",
       "title": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
@@ -4461,37 +4491,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46431-em-fevereiro-vendas-no-varejo-crescem-0-6-2.html",
       "published_at": "2026-04-15T09:00:00+00:00",
       "collected_at": "2026-04-15T17:07:28.412837+00:00"
-    },
-    {
-      "id": "f2c6d343736f2aa3",
-      "title": "Vendas do varejo crescem 0,6% e atingem novo recorde em fevereiro",
-      "summary": "Supermercados contribuíram para o crescimento das vendas no varejo - Foto: Acervo IBGE Em fevereiro de 2026, o volume de vendas do comércio varejista do país cresceu 0,6% frente a janeiro, na série com influências sazonais. Com esse desempenho, o setor renova o recorde que tinha ...",
-      "category": "Resultado Financeiro",
-      "relevance": "alta",
-      "keywords": [
-        "ibge",
-        "varejo"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46434-vendas-do-varejo-crescem-0-6-e-atingem-novo-recorde-em-fevereiro.html",
-      "published_at": "2026-04-15T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:23.636133+00:00"
-    },
-    {
-      "id": "eb85ac0857a11fe4",
-      "title": "Segundo dia do Workshop de Experiências de Censos de População em Situação de Rua é marcado pela troca de informações e vivências municipais",
-      "summary": "O compartilhamento de conhecimentos sobre a realização de pesquisas junto à população de rua foi destaque no segundo dia do “Workshop de Experiências de Censos de População em Situação de Rua”, promovido pelo IBGE, nesta terça-feira (14). O evento tem como objetivo estabelecer um...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46445-segundo-dia-do-workshop-de-experiencias-de-censos-de-populacao-em-situacao-de-rua-e-marcado-pela-troca-de-informacoes-e-vivencias-municipais.html",
-      "published_at": "2026-04-15T12:52:18+00:00",
-      "collected_at": "2026-04-15T17:07:18.794762+00:00"
     }
   ]
 }
