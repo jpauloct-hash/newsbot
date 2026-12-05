@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04T19:38:05.774432+00:00",
+  "updated_at": "2026-12-05T02:18:07.959232+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "343a902cac683d85",
+      "title": "ATA DA REUNIÃO DO COLEGIADO Nº 17 DE 30.06.2026",
+      "summary": "<p>Tipo: Ordinária</p> <p>Participantes:</p> <p><p><strong>&bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &ndash; PRESIDENTE</strong><strong><br /> &bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &ndash; DIRETOR<sup>&nbsp;(1)</sup><br /> &bull; IGOR MUNIZ &ndash; DIRETOR<br /> <br /...",
+      "category": "Regulatorio",
+      "relevance": "media",
+      "keywords": [
+        "cvm"
+      ],
+      "source_id": "cvm_decisoes",
+      "source_name": "CVM — Decisões do Colegiado",
+      "url": "http://www.cvm.gov.br/decisoes/2026/20260630_R1.html",
+      "published_at": "2026-12-04T19:18:02+00:00",
+      "collected_at": "2026-12-05T02:18:05.466604+00:00"
+    },
     {
       "id": "6926b9e0f9b0918d",
       "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
@@ -4475,22 +4490,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46435-ibge-e-recebido-pela-governadora-do-rio-grande-do-norte-para-discutir-uso-de-dados-inovacao-e-criacao-de-grupo-de-trabalho.html",
       "published_at": "2026-04-14T04:46:15+00:00",
       "collected_at": "2026-04-15T17:07:33.120381+00:00"
-    },
-    {
-      "id": "275376112d6eefdf",
-      "title": "Em fevereiro, vendas no varejo crescem 0,6%",
-      "summary": "Em fevereiro de 2026, o volume de vendas do comércio varejista cresceu 0,6% frente a janeiro deste ano, na série com ajuste sazonal. Com isso, a média móvel trimestral foi de 0,2%. Frente a fevereiro de 2025, o volume de vendas do varejo cresceu 0,2%. O acumulado nos últimos 12 m...",
-      "category": "Operacional",
-      "relevance": "alta",
-      "keywords": [
-        "ibge",
-        "varejo"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46431-em-fevereiro-vendas-no-varejo-crescem-0-6-2.html",
-      "published_at": "2026-04-15T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:28.412837+00:00"
     }
   ]
 }

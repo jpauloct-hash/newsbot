@@ -5,7 +5,15 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:38:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:18:07 +0000</lastBuildDate>
+    <item>
+      <title>ATA DA REUNIÃO DO COLEGIADO Nº 17 DE 30.06.2026</title>
+      <link>http://www.cvm.gov.br/decisoes/2026/20260630_R1.html</link>
+      <description>&lt;p&gt;Tipo: Ordinária&lt;/p&gt; &lt;p&gt;Participantes:&lt;/p&gt; &lt;p&gt;&lt;p&gt;&lt;strong&gt;&amp;bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &amp;ndash; PRESIDENTE&lt;/strong&gt;&lt;strong&gt;&lt;br /&gt; &amp;bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &amp;ndash; DIRETOR&lt;sup&gt;&amp;nbsp;(1)&lt;/sup&gt;&lt;br /&gt; &amp;bull; IGOR MUNIZ &amp;ndash; DIRETOR&lt;br /&gt; &lt;br /...</description>
+      <category>Regulatorio</category>
+      <guid>343a902cac683d85</guid>
+      <pubDate>Fri, 04 Dec 2026 19:18:02 +0000</pubDate>
+    </item>
     <item>
       <title>Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html</link>
@@ -397,14 +405,6 @@
       <category>Mercado de Capitais</category>
       <guid>0ab00f4910a2eeab</guid>
       <pubDate>Mon, 05 Oct 2026 10:04:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Produção industrial recua 0,6% em agosto</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48200-producao-industrial-recua-0-6-em-agosto.html</link>
-      <description>Em agosto de 2026, a produção industrial recuou 0,6% frente a julho, eliminando a variação positiva de 0,1% verificada em julho, quando interrompeu dois meses consecutivos de queda na produção. Em relação a agosto de 2025, a indústria teve queda de 1,2% e intensificou a taxa nega...</description>
-      <category>Resultado Financeiro</category>
-      <guid>c19b252772cdd988</guid>
-      <pubDate>Fri, 02 Oct 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
