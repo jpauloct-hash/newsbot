@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:28:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:54:45 +0000</lastBuildDate>
+    <item>
+      <title>Comércio varia 0,1% em outubro e marca três meses de estabilidade</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html</link>
+      <description>Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação com setembro de 2026, na série com ajuste sazonal. ...</description>
+      <category>Resultado Financeiro</category>
+      <guid>8e5925c012f63601</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Em outubro, comércio varejista registra variação de 0,1%</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html</link>
+      <description>É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de 2026. Período Varejo Varejo Ampliado Volume de vendas ...</description>
+      <category>Resultado Financeiro</category>
+      <guid>f350a520f0895332</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html</link>
@@ -389,22 +405,6 @@
       <category>Regulatorio</category>
       <guid>7a7470f3d2c26f26</guid>
       <pubDate>Thu, 08 Oct 2026 19:29:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Confest/Confege 2026 terá participação internacional e debates sobre dados, inovação e estatísticas</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48253-confest-coletiva-apresenta-programacao-internacional-2026.html</link>
-      <description>O IBGE apresentou, nesta quinta-feira (8/10), a programação internacional da Conferência Nacional dos Agentes Produtores e Usuários de Dados (Confest/Confege) 2026, no Auditório Joaquim Victor de Holanda, na sede da Federação das Indústrias do Estado do Rio Grande do Norte (Fiern...</description>
-      <category>Mercado de Capitais</category>
-      <guid>670e7cc5d91ab95d</guid>
-      <pubDate>Thu, 08 Oct 2026 04:10:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Em agosto, indústria recua em dez dos 15 locais pesquisados</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48242-em-agosto-industria-recua-em-dez-dos-15-locais-pesquisados.html</link>
-      <description>Em agosto de 2026, a produção industrial nacional recuou -0,6% frente ao mês anterior, na série com ajuste sazonal, com dez dos quinze locais pesquisados apresentando resultados negativos. As reduções mais acentuadas ocorreram no Pará (-7,3%), Amazonas (-5,7%) e Rio Grande do Sul...</description>
-      <category>Resultado Financeiro</category>
-      <guid>7f3df52c9ee58fd1</guid>
-      <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-08T01:28:40.639952+00:00",
+  "updated_at": "2026-12-08T12:54:45.468207+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "8e5925c012f63601",
+      "title": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+      "summary": "Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação com setembro de 2026, na série com ajuste sazonal. ...",
+      "category": "Resultado Financeiro",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "varejo"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "collected_at": "2026-12-08T12:54:40.663338+00:00"
+    },
+    {
+      "id": "f350a520f0895332",
+      "title": "Em outubro, comércio varejista registra variação de 0,1%",
+      "summary": "É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de 2026. Período Varejo Varejo Ampliado Volume de vendas ...",
+      "category": "Resultado Financeiro",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "varejo"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "collected_at": "2026-12-08T12:54:35.791134+00:00"
+    },
     {
       "id": "90dc75452156e882",
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
@@ -4459,36 +4491,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46406-volume-dos-servicos-varia-0-1-em-fevereiro.html",
       "published_at": "2026-04-14T09:00:00+00:00",
       "collected_at": "2026-04-15T17:07:52.673121+00:00"
-    },
-    {
-      "id": "d0eaf9ba9fbbbd65",
-      "title": "Estimativa da produção de cereais, leguminosas e oleaginosas de março de 2026 é recorde da série histórica",
-      "summary": "Estimativa da produção de soja alcançou novo recorde na série histórica em 2026, totalizando 173,7 milhões de toneladas - Foto: Gilson Abreu/AEN A estimativa de março de 2026 para a safra nacional de cereais, leguminosas e oleaginosas atingiu 348,4 milhões de toneladas, 0,7% maio...",
-      "category": "Operacional",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46411-estimativa-da-producao-de-cereais-leguminosas-e-oleaginosas-de-marco-de-2026-e-recorde-da-serie-historica.html",
-      "published_at": "2026-04-14T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:47.764001+00:00"
-    },
-    {
-      "id": "25996da0480b103e",
-      "title": "Em março, IBGE prevê safra de 348,4 milhões de toneladas para 2026",
-      "summary": "A estimativa de março de 2026 para a safra nacional de cereais, leguminosas e oleaginosas foi de 348,4 milhões de toneladas, 0,7% maior que a obtida em 2025 (346,1 milhões de toneladas), crescimento de 2,3 milhões de toneladas. Em relação a fevereiro, houve aumento de 4,3 milhões...",
-      "category": "Operacional",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46408-em-marco-ibge-preve-safra-de-348-4-milhoes-de-toneladas-para-2026.html",
-      "published_at": "2026-04-14T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:42.880897+00:00"
     }
   ]
 }
