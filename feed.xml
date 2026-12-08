@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:05:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:28:40 +0000</lastBuildDate>
+    <item>
+      <title>IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html</link>
+      <description>IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026. A publicação reúne os principais compromissos da Presidência, diretorias, coorden...</description>
+      <category>Mercado de Capitais</category>
+      <guid>90dc75452156e882</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Censo Demográfico aponta que 72,76% das lideranças indígenas têm entre 30 e 59 anos de idade</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48890-censo2022indigena.html</link>
+      <description>Divulgação traz dados inéditos sobre lideranças e localidades indígenas do país. - Foto: Marcelo Camargo/ Agência Brasil O IBGE divulgou, nesta segunda-feira (07), dados do Censo Demográfico 2022: Localidades indígenas: Principais características socio-organizativas, acesso a inf...</description>
+      <category>Operacional</category>
+      <guid>bc33aa02dba70823</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ATA DA REUNIÃO DO COLEGIADO Nº 17 DE 30.06.2026</title>
       <link>http://www.cvm.gov.br/decisoes/2026/20260630_R1.html</link>
@@ -389,22 +405,6 @@
       <category>Resultado Financeiro</category>
       <guid>7f3df52c9ee58fd1</guid>
       <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Consulta Pública SNC 01/26</title>
-      <link>http://www.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html</link>
-      <description>&lt;p&gt;Consulta Pública abrangente destinada à obtenção de subsídios para a convergência às normas internacionais de contabilidade do arcabouço normativo contábil aplicado aos Fundos de Investimento.&lt;/p&gt; &lt;p&gt;Prazo para Manifestação: 04/12/2025&lt;/p&gt; &lt;p&gt;Fase: Aberta para manifestações&lt;/p...</description>
-      <category>Regulatorio</category>
-      <guid>5a371b0d57a9b88d</guid>
-      <pubDate>Mon, 05 Oct 2026 09:59:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Consulta Pública SNC 02/26</title>
-      <link>http://www.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html</link>
-      <description>&lt;p&gt;&lt;span style="font-family: Calibri, sans-serif; font-size: 12pt;"&gt;Aprova a Revisão de Pronunciamentos Técnicos n&amp;ordm; 30, emitido pelo Comitê de Pronunciamentos Contábeis &amp;ndash; CPC.&lt;/span&gt;&lt;/p&gt; &lt;p&gt;Prazo para Manifestação: 03/11/2026&lt;/p&gt; &lt;p&gt;Fase: Aberta para manifestações&lt;/p&gt;</description>
-      <category>Mercado de Capitais</category>
-      <guid>0ab00f4910a2eeab</guid>
-      <pubDate>Mon, 05 Oct 2026 10:04:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

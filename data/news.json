@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-07T11:05:40.853471+00:00",
+  "updated_at": "2026-12-08T01:28:40.639952+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "90dc75452156e882",
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
+      "summary": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026. A publicação reúne os principais compromissos da Presidência, diretorias, coorden...",
+      "category": "Mercado de Capitais",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html",
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "collected_at": "2026-12-08T01:28:36.267797+00:00"
+    },
+    {
+      "id": "bc33aa02dba70823",
+      "title": "Censo Demográfico aponta que 72,76% das lideranças indígenas têm entre 30 e 59 anos de idade",
+      "summary": "Divulgação traz dados inéditos sobre lideranças e localidades indígenas do país. - Foto: Marcelo Camargo/ Agência Brasil O IBGE divulgou, nesta segunda-feira (07), dados do Censo Demográfico 2022: Localidades indígenas: Principais características socio-organizativas, acesso a inf...",
+      "category": "Operacional",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "serviços"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48890-censo2022indigena.html",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "collected_at": "2026-12-08T01:28:31.432444+00:00"
+    },
     {
       "id": "343a902cac683d85",
       "title": "ATA DA REUNIÃO DO COLEGIADO Nº 17 DE 30.06.2026",
@@ -4458,38 +4489,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46408-em-marco-ibge-preve-safra-de-348-4-milhoes-de-toneladas-para-2026.html",
       "published_at": "2026-04-14T09:00:00+00:00",
       "collected_at": "2026-04-15T17:07:42.880897+00:00"
-    },
-    {
-      "id": "346c1eb5b6646e01",
-      "title": "Serviços avançam 0,1% em fevereiro, puxados por informação e comunicação e transporte rodoviário de cargas",
-      "summary": "A atividade de Informação e comunicação (1,1%) avançou em fevereiro, com destaque para Serviços de TI - Foto: PxHere O volume de Serviços do país variou 0,1% em fevereiro de 2026, em relação a janeiro, influenciado pelas altas nas atividades de Informação e Comunicação (1,1%), co...",
-      "category": "Resultado Financeiro",
-      "relevance": "alta",
-      "keywords": [
-        "ibge",
-        "serviços"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46409-servicos-avancam-0-1-em-fevereiro-puxados-por-informacao-e-comunicacao-e-transporte-rodoviario-de-cargas.html",
-      "published_at": "2026-04-14T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:38.057798+00:00"
-    },
-    {
-      "id": "4257273612d5aaa5",
-      "title": "IBGE se reúne com governadora do Rio Grande do Norte para debater dados, inovação e grupo de trabalho",
-      "summary": "Presidente do IBGE Marcio Pochmann com a governadora do Rio Grande do Norte, Fátima Bezerra - Foto: Sandro Menezes/Governo do Estado O Instituto Brasileiro de Geografia e Estatística (IBGE) realizou, na sexta-feira (10), uma visita institucional à governadora do Rio Grande do Nor...",
-      "category": "Fiscal",
-      "relevance": "alta",
-      "keywords": [
-        "ibge",
-        "fiscal"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46435-ibge-e-recebido-pela-governadora-do-rio-grande-do-norte-para-discutir-uso-de-dados-inovacao-e-criacao-de-grupo-de-trabalho.html",
-      "published_at": "2026-04-14T04:46:15+00:00",
-      "collected_at": "2026-04-15T17:07:33.120381+00:00"
     }
   ]
 }
