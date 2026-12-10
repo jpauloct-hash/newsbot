@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:36:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:19:22 +0000</lastBuildDate>
+    <item>
+      <title>Em outubro, indústria recua em 9 dos 15 locais pesquisados</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html</link>
+      <description>Com a queda de 0,2% na produção industrial em outubro de 2026, na série com ajuste sazonal, 9 dos 15 locais pesquisados pelo IBGE acompanharam esse movimento negativo. Ceará (-6,8%), Pernambuco (-6,5%) e Rio Grande do Sul (-4,4%) apresentaram os recuos mais acentuados, seguidos d...</description>
+      <category>Resultado Financeiro</category>
+      <guid>6b1d8f1e47908cc4</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Produção industrial recua em 9 dos 15 locais pesquisados em outubro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html</link>
+      <description>O Ceará teve a queda mais intensa da produção industrial em outubro, frente a setembro - Foto: Foto: Helene Santos/Governo do Ceará A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em outubro, na comparação com setembro, puxando o resultad...</description>
+      <category>Resultado Financeiro</category>
+      <guid>6bd68361b16ae321</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Comércio varia 0,1% em outubro e marca três meses de estabilidade</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html</link>
@@ -389,22 +405,6 @@
       <category>Politica Monetaria</category>
       <guid>8b5f8efe944fdd26</guid>
       <pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ATA DA REUNIÃO DO COLEGIADO Nº 5 DE 17.03.2026</title>
-      <link>http://www.cvm.gov.br/decisoes/2026/20260317_R1.html</link>
-      <description>&lt;p&gt;Tipo: Ordinária&lt;/p&gt; &lt;p&gt;Participantes:&lt;/p&gt; &lt;p&gt;&lt;p&gt;&lt;strong&gt;&amp;bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &amp;ndash; DIRETOR (PRESIDENTE INTERINO)&lt;/strong&gt;&lt;sup&gt;&lt;strong&gt; (1)&lt;/strong&gt;&lt;/sup&gt;&lt;br /&gt; &lt;strong&gt; &amp;bull; MARINA PALMA COPOLA DE CARVALHO &amp;ndash; DIRETORA&lt;sup&gt; (1)&lt;/sup&gt;&lt;br /&gt; &lt;/stro...</description>
-      <category>Regulatorio</category>
-      <guid>64725e463e76a247</guid>
-      <pubDate>Thu, 08 Oct 2026 21:12:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXTRATO DE ATA DA REUNIÃO DO COLEGIADO Nº 24 DE 01.09.2026</title>
-      <link>http://www.cvm.gov.br/decisoes/2026/20260901_R1.html</link>
-      <description>&lt;p&gt;Tipo: Ordinária&lt;/p&gt; &lt;p&gt;Participantes:&lt;/p&gt; &lt;p&gt;&lt;p&gt;&lt;strong&gt;&amp;bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &amp;ndash; PRESIDENTE &lt;sup&gt;(1)&lt;/sup&gt;&lt;br /&gt; &amp;bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &amp;ndash; DIRETOR &lt;sup&gt;(2)&lt;/sup&gt;&lt;br /&gt; &amp;bull; MARINA PALMA COPOLA &amp;ndash; DIRETORA &lt;sup&gt;(1)...</description>
-      <category>Regulatorio</category>
-      <guid>7a7470f3d2c26f26</guid>
-      <pubDate>Thu, 08 Oct 2026 19:29:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

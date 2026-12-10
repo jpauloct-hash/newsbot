@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-09T10:36:12.275334+00:00",
+  "updated_at": "2026-12-10T01:19:22.879540+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "6b1d8f1e47908cc4",
+      "title": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+      "summary": "Com a queda de 0,2% na produção industrial em outubro de 2026, na série com ajuste sazonal, 9 dos 15 locais pesquisados pelo IBGE acompanharam esse movimento negativo. Ceará (-6,8%), Pernambuco (-6,5%) e Rio Grande do Sul (-4,4%) apresentaram os recuos mais acentuados, seguidos d...",
+      "category": "Resultado Financeiro",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "produção industrial"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "collected_at": "2026-12-10T01:19:18.593338+00:00"
+    },
+    {
+      "id": "6bd68361b16ae321",
+      "title": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+      "summary": "O Ceará teve a queda mais intensa da produção industrial em outubro, frente a setembro - Foto: Foto: Helene Santos/Governo do Ceará A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em outubro, na comparação com setembro, puxando o resultad...",
+      "category": "Resultado Financeiro",
+      "relevance": "alta",
+      "keywords": [
+        "ibge",
+        "produção industrial"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "collected_at": "2026-12-10T01:19:13.775130+00:00"
+    },
     {
       "id": "8e5925c012f63601",
       "title": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
@@ -4460,37 +4492,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46396-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-13-a-17-de-abril.html",
       "published_at": "2026-04-13T09:00:00+00:00",
       "collected_at": "2026-04-15T17:08:02.413847+00:00"
-    },
-    {
-      "id": "e490103548e54cfb",
-      "title": "IBGE reúne especialistas e movimentos sociais em Workshop de Experiências de Censos de População em Situação de Rua",
-      "summary": "Representantes do Poder Público, das Universidades, de Movimentos Sociais e de Organismos Internacionais participam, entre os dias 13 e 15 de abril, do Workshop de Experiências de Censos de População em Situação de Rua. O evento, promovido pelo IBGE, debate os desafios e as boas ...",
-      "category": "Operacional",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46416-ibge-reune-especialistas-e-movimentos-sociais-em-workshop-de-experiencias-de-censos-de-populacao-em-situacao-de-rua.html",
-      "published_at": "2026-04-13T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:57.630598+00:00"
-    },
-    {
-      "id": "975ae56c5f13d8a6",
-      "title": "Volume dos Serviços varia 0,1% em fevereiro",
-      "summary": "Em fevereiro de 2026, o volume de serviços no Brasil teve variação positiva de 0,1% frente a janeiro de 2026, na série com ajuste sazonal. Dessa forma, o setor de serviços está 20,0% acima do nível de fevereiro de 2020 (pré-pandemia) e iguala, em fevereiro de 2026, o topo da séri...",
-      "category": "Resultado Financeiro",
-      "relevance": "alta",
-      "keywords": [
-        "ibge",
-        "serviços"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/46406-volume-dos-servicos-varia-0-1-em-fevereiro.html",
-      "published_at": "2026-04-14T09:00:00+00:00",
-      "collected_at": "2026-04-15T17:07:52.673121+00:00"
     }
   ]
 }
