@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:29:30 +0000</lastBuildDate>
+    <item>
+      <title>Volume dos Serviços varia -0,3% em outubro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html</link>
+      <description>Período Variação (%) Volume Receita Nominal Outubro 26 / Setembro 26* -0,3 -0,2 Outubro 26 / Outubro 25 -1,3 4,9 Acumulada Janeiro-Outubro 1,2 7,0 Acumulada em 12 Meses 1,5 7,1 * série com ajuste sazonal Em outubro de 2026, o volume de serviços no Brasil teve variação negativa de...</description>
+      <category>Operacional</category>
+      <guid>dbc5874f023bae09</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moradores de um em cada cinco domicílios do Brasil viajaram em 2025</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html</link>
+      <description>Apesar da queda, destinos de sol e praia permaneceram como principal tipo de lazer - Foto: Licia Rubinstein/Agência IBGE Notícias Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em 2024 e 20,6 milhões em 202...</description>
+      <category>Resultado Financeiro</category>
+      <guid>d794e11dae92da52</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Em outubro, indústria recua em 9 dos 15 locais pesquisados</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html</link>
@@ -389,22 +405,6 @@
       <category>Regulatorio</category>
       <guid>6b4c93cc14a6af90</guid>
       <pubDate>Thu, 15 Oct 2026 04:26:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Volume dos Serviços varia -0,1% em agosto</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48279-volume-dos-servicos-varia-0-1-em-agosto.html</link>
-      <description>Período Variação (%) Volume Receita Nominal Agosto 26 / Julho 26* -0,1 0,2 Agosto 26 / Agosto 25 0,6 6,1 Acumulada Janeiro-Agosto 1,7 7,4 Acumulada em 12 Meses 2,2 7,5 * série com ajuste sazonal Em agosto de 2026, o volume de serviços no Brasil teve variação negativa de 0,1% fren...</description>
-      <category>Resultado Financeiro</category>
-      <guid>2b26813e63a77f50</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>IPCA fica em 0,82% em setembro</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48246-ipca-fica-em-0-82-em-setembro.html</link>
-      <description>O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de setembro foi de 0,82%, 1,14 ponto percentual (p.p.) acima do -0,32% registrado em agosto. No ano, o IPCA acumula alta de 3,95% e, nos últimos 12 meses, o índice ficou em 4,58%, acima dos 4,22% dos 12 meses imediatamente an...</description>
-      <category>Politica Monetaria</category>
-      <guid>8b5f8efe944fdd26</guid>
-      <pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
