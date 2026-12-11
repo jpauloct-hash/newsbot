@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-10T16:29:30.249357+00:00",
+  "updated_at": "2026-12-11T08:21:31.021002+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "d99b19d3540913f9",
+      "title": "ATA DA REUNIÃO DO COLEGIADO Nº 33 DE 03.11.2026",
+      "summary": "<p>Tipo: Ordinária</p> <p>Participantes:</p> <p><p><strong>&bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &ndash; PRESIDENTE<br /> &bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &ndash; DIRETOR <sup>(1)</sup><br /> &bull; MARINA PALMA COPOLA &ndash; DIRETORA <sup>(2)</sup><br /> &b...",
+      "category": "Regulatorio",
+      "relevance": "media",
+      "keywords": [
+        "cvm"
+      ],
+      "source_id": "cvm_decisoes",
+      "source_name": "CVM — Decisões do Colegiado",
+      "url": "http://www.cvm.gov.br/decisoes/2026/20261103_R1.html",
+      "published_at": "2026-12-10T19:16:10+00:00",
+      "collected_at": "2026-12-11T08:21:27.930338+00:00"
+    },
     {
       "id": "dbc5874f023bae09",
       "title": "Volume dos Serviços varia -0,3% em outubro",
@@ -4477,21 +4492,6 @@
       "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2021_159.html",
       "published_at": "2026-04-16T13:34:58+00:00",
       "collected_at": "2026-04-16T13:50:28.505993+00:00"
-    },
-    {
-      "id": "535cf907fe4a7b3e",
-      "title": "Resolução CVM 242, de 13 de Abril de 2026",
-      "summary": "<p>Aprova o Documento de Revisão de Pronunciamentos Técnicos n&ordm; 29, emitido pelo Comitê de Pronunciamentos Contábeis &ndash; CPC.</p> <p><br /> (Publicada no DOU de 14.04.2026)&nbsp;</p> <hr /> <p><strong>- Resolução CVM 242: <a href=\"/legislacao/resolucoes/anexos/200/resol2...",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_legislacao",
-      "source_name": "CVM — Legislação",
-      "url": "http://www.cvm.gov.br/legislacao/resolucoes/resol242.html",
-      "published_at": "2026-04-14T12:48:11+00:00",
-      "collected_at": "2026-04-15T19:21:20.301079+00:00"
     }
   ]
 }
