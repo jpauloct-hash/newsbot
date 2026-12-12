@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-11T08:21:31.021002+00:00",
+  "updated_at": "2026-12-12T02:13:56.216285+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "3b2db0ea737b7587",
+      "title": "IPCA fica em 0,36% em novembro",
+      "summary": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da taxa de 0,14% registrada em ou...",
+      "category": "Politica Monetaria",
+      "relevance": "alta",
+      "keywords": [
+        "ipca",
+        "ibge",
+        "serviços"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "collected_at": "2026-12-12T02:13:52.877243+00:00"
+    },
+    {
+      "id": "0b1abe86616138a7",
+      "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+      "summary": "Tomate (43,36%) registra maior impacto individual no IPCA de novembro (0,16 p.p.) e acumula alta de 172,04% em 2026 - Foto: Winfredor/Wikimedia commons O Índice de Preços ao Consumido Amplo (IPCA) acelerou de 0,14% em outubro para 0,36% em novembro, um aumento de 0,22 ponto perce...",
+      "category": "Politica Monetaria",
+      "relevance": "alta",
+      "keywords": [
+        "ipca",
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "collected_at": "2026-12-12T02:13:48.236027+00:00"
+    },
     {
       "id": "d99b19d3540913f9",
       "title": "ATA DA REUNIÃO DO COLEGIADO Nº 33 DE 03.11.2026",
@@ -4462,36 +4495,6 @@
       "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2026_081.html",
       "published_at": "2026-04-16T12:09:51+00:00",
       "collected_at": "2026-04-16T13:50:38.425635+00:00"
-    },
-    {
-      "id": "1c642d9aa8bb4cbe",
-      "title": "Portaria CVM/PTE Nº 114/2025, de 19 de Setembro de 2025",
-      "summary": "<p>Define os critérios e os procedimentos para o acompanhamento e avaliação de desempenho dos servidores efetivos em estágio probatório da Comissão de Valores Mobiliários.</p> <p>ALTERADA pela Portaria PTE <a href=\"/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2026_027...",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_legislacao",
-      "source_name": "CVM — Legislação",
-      "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2025_114.html",
-      "published_at": "2026-04-16T13:32:55+00:00",
-      "collected_at": "2026-04-16T13:50:33.580712+00:00"
-    },
-    {
-      "id": "1a5e20a54183a448",
-      "title": "Portaria CVM/PTE Nº 159/2021, de 31 de Agosto de 2021",
-      "summary": "<p>Define os critérios e os procedimentos para o acompanhamento e avaliação de desempenho dos servidores efetivos em estágio probatório da Comissão de Valores Mobiliários.</p> <p>ALTERADA pela Portaria PTE <a href=\"/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2026_028...",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_legislacao",
-      "source_name": "CVM — Legislação",
-      "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2021_159.html",
-      "published_at": "2026-04-16T13:34:58+00:00",
-      "collected_at": "2026-04-16T13:50:28.505993+00:00"
     }
   ]
 }
