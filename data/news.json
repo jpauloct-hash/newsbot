@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13T23:32:04.321322+00:00",
+  "updated_at": "2026-12-14T12:55:06.393382+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "37d57da53614fa0c",
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 14 a 18 de dezembro",
+      "summary": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (14) a Agenda IBGE para a semana de 14 a 18 de dezembro de 2026. A publicação reúne os principais compromissos da Presidência, diretorias, coord...",
+      "category": "Mercado de Capitais",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49037-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-18-de-dezembro.html",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "collected_at": "2026-12-14T12:55:01.675805+00:00"
+    },
     {
       "id": "3b2db0ea737b7587",
       "title": "IPCA fica em 0,36% em novembro",
@@ -4480,21 +4495,6 @@
       "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2024_111.html",
       "published_at": "2026-04-16T12:06:47+00:00",
       "collected_at": "2026-04-16T13:50:43.265537+00:00"
-    },
-    {
-      "id": "bfbb74322a568431",
-      "title": "Portaria CVM/PTE Nº 81/2026, de 15 de Abril de 2026",
-      "summary": "<p>Institui o Programa de Gestão e Desempenho (PGD) no âmbito da Comissão de Valores Mobiliários (CVM) e dá outras providências.</p> <p>REVOGA a Portaria PTE <a href=\"/legislacao/portarias/portaria2024_111.html\" target=\"_blank\">111/24</a>.</p>",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_legislacao",
-      "source_name": "CVM — Legislação",
-      "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2026_081.html",
-      "published_at": "2026-04-16T12:09:51+00:00",
-      "collected_at": "2026-04-16T13:50:38.425635+00:00"
     }
   ]
 }
