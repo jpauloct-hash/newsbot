@@ -1,7 +1,80 @@
 {
-  "updated_at": "2026-12-15T10:38:19.288295+00:00",
+  "updated_at": "2026-12-16T04:57:56.989123+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "828616d0c1b20649",
+      "title": "ATA DA REUNIÃO DO COLEGIADO Nº 43 DE 25.11.2025",
+      "summary": "<p>Tipo: Ordinária</p> <p>Participantes:</p> <p><p><strong>&bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &ndash; PRESIDENTE INTERINO</strong><br /> <strong>&bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &ndash; DIRETOR </strong><sup><strong>(1)</strong></sup><br /> <strong>&bull; ...",
+      "category": "Regulatorio",
+      "relevance": "media",
+      "keywords": [
+        "cvm"
+      ],
+      "source_id": "cvm_decisoes",
+      "source_name": "CVM — Decisões do Colegiado",
+      "url": "http://www.cvm.gov.br/decisoes/2025/20251125_R1.html",
+      "published_at": "2026-12-15T19:24:56+00:00",
+      "collected_at": "2026-12-16T04:57:53.925261+00:00"
+    },
+    {
+      "id": "b2dc96a2a7a03ee3",
+      "title": "IBGE prevê safra de 348,9 milhões de toneladas para 2027, queda de 2,0% frente a 2026",
+      "summary": "O segundo prognóstico da produção nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 realizado pelo IBGE indica uma safra de 348,9 milhões de toneladas, declínio de 2,0% em relação a 2026 (ou 7,0 milhões de toneladas a menos). Em relação ao 1º prognóstico, divulgado...",
+      "category": "Operacional",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "collected_at": "2026-12-16T04:57:48.134701+00:00"
+    },
+    {
+      "id": "5bfbc783e9680722",
+      "title": "Segundo prognóstico indica queda de 2% na safra de 2027, totalizando 348, 9 milhões de toneladas",
+      "summary": "Nova estimativa representa avanço de 0,6% ante o primeiro prognóstico - Foto: Roberto Kazuhiko/Embrapa A safra nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 deve somar 348,9 milhões de toneladas. O número representa um declínio de 2% (7,0 milhões de toneladas a...",
+      "category": "Operacional",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas.html",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "collected_at": "2026-12-16T04:57:43.494037+00:00"
+    },
+    {
+      "id": "28980ac0571f282d",
+      "title": "Abate de bovinos recua no 3º trimestre, enquanto suínos e frangos atingem recorde da série histórica",
+      "summary": "No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas, queda de 13,4% na base de comparação anual - Foto: Licia Rubinstein/Agência IBGE Notícias No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas. O total representa uma red...",
+      "category": "Mercado de Capitais",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49059-abate-de-bovinos-recua-no-3-trimestre-enquanto-suinos-e-frangos-atingem-recorde-da-serie-historica.html",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "collected_at": "2026-12-16T04:57:38.834184+00:00"
+    },
+    {
+      "id": "4f64ecd4f05c0ea9",
+      "title": "Brasil registra queda no abate de bovinos no 3º trimestre e recorde no de suínos e frangos",
+      "summary": "No 3º trimestre de 2026, foram abatidas 9,82 milhões de cabeças de bovinos, valor que representa queda de 13,4% em relação ao mesmo período em 2025 e de 9,1% na comparação com o 2° trimestre de 2026. O total, abaixo de 10 milhões de cabeças abatidas, não era registrado desde o 1°...",
+      "category": "Resultado Financeiro",
+      "relevance": "media",
+      "keywords": [],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "collected_at": "2026-12-16T04:57:34.127584+00:00"
+    },
     {
       "id": "37d57da53614fa0c",
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 14 a 18 de dezembro",
@@ -4420,81 +4493,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46457-ibge-celebra-90-anos-com-evento-no-itamaraty-e-lancamento-de-publicacoes-ineditas.html",
       "published_at": "2026-04-17T10:56:18+00:00",
       "collected_at": "2026-04-17T14:58:13.057295+00:00"
-    },
-    {
-      "id": "d8e745f4c49b587f",
-      "title": "Domicílios alugados cresceram mais de 50% desde 2016",
-      "summary": "O número de domicílios alugados foi o que mais cresceu de 2016 para 2025 (54,1%), enquanto o de domicílios próprios ainda pagando aumentou 31,2% e o de domicílios próprios pagos subiu 7,2% - Foto: Pxhere (montagem) Em 2025, o número de domicílios particulares permanentes aumentou...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46449-domicilios-alugados-cresceram-mais-de-50-desde-2016.html",
-      "published_at": "2026-04-17T10:00:00+00:00",
-      "collected_at": "2026-04-17T13:51:58.499926+00:00"
-    },
-    {
-      "id": "019dea86604358a6",
-      "title": "IBGE participa de reuniões com institutos de estatística do BRICS",
-      "summary": "O IBGE participou da primeira de duas reuniões virtuais com os institutos nacionais de estatística dos países-membros do BRICS. O convite para o evento partiu do Ministério de Estatísticas e Implementação de Programas (MoSPI) da Índia e teve como tema “Construindo para a Resiliên...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46451-ibge-participa-de-reunioes-com-institutos-de-estatistica-do-brics.html",
-      "published_at": "2026-04-16T02:27:34+00:00",
-      "collected_at": "2026-04-16T19:19:16.146212+00:00"
-    },
-    {
-      "id": "92b0f4ecfe75387a",
-      "title": "IBGE promove reunião técnica para debater metodologia sobre população em áreas de risco",
-      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) realizou, no último dia 08, no Centro de Inteligência Corporativa (CIC), no Rio de Janeiro, uma reunião técnica para debate metodológico e tomada de decisões sobre a produção de contabilização e caracterização da população ...",
-      "category": "Resultado Financeiro",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46453-ibge-promove-reuniao-tecnica-para-debater-metodologia-sobre-populacao-em-areas-de-risco.html",
-      "published_at": "2026-04-16T03:22:19+00:00",
-      "collected_at": "2026-04-16T19:19:11.193410+00:00"
-    },
-    {
-      "id": "34eb708792ac06d0",
-      "title": "Oficinas participativas fecham o Workshop de Experiências em Censos de População de Rua",
-      "summary": "IBGE apresentou os projetos de mapeamento, planejamento e questionários para escrutínio dos participantes. - Foto: Hiago Martins O terceiro dia do Workshop de Experiências de Censos da População em Situação de Rua, nesta quarta-feira (15), foi marcado pelas oficinas de debates. M...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46448-oficinas-participativas-fecham-o-workshop-de-experiencias-em-censos-de-populacao-de-rua.html",
-      "published_at": "2026-04-16T01:30:34+00:00",
-      "collected_at": "2026-04-16T17:17:38.461706+00:00"
-    },
-    {
-      "id": "f69505194c6bff27",
-      "title": "Portaria CVM/PTE Nº 111/2024, de 25 de Outubro de 2024",
-      "summary": "<p>Autoriza e institui, no âmbito da Comissão de Valores Mobiliários, o novo Programa de Gestão e Desempenho (PGD) para o exercício de atividades que serão avaliadas em função da efetividade e da qualidade das entregas.</p> <p>ALTERADA pela Portaria PTE <a href=\"/export/sites/cvm...",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_legislacao",
-      "source_name": "CVM — Legislação",
-      "url": "http://www.cvm.gov.br/legislacao/portarias/portaria2024_111.html",
-      "published_at": "2026-04-16T12:06:47+00:00",
-      "collected_at": "2026-04-16T13:50:43.265537+00:00"
     }
   ]
 }
