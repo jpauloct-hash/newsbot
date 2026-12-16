@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16T15:54:34.865096+00:00",
+  "updated_at": "2026-12-16T22:56:59.025705+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "f089f32bdc17d0e9",
+      "title": "Mulheres gastaram 12 horas semanais a mais que os homens com trabalho doméstico e de cuidado em 2025",
+      "summary": "Mulheres pretas apresentaram a maior taxa de realização de trabalho doméstico não remunerado - Foto: Gabriel Frank/Pexels Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais de idade (80,5%) realizaram trabalho doméstico ou de cuidado não remunerado no Brasil. A partici...",
+      "category": "Operacional",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "collected_at": "2026-12-16T22:55:57.964080+00:00"
+    },
     {
       "id": "828616d0c1b20649",
       "title": "ATA DA REUNIÃO DO COLEGIADO Nº 43 DE 25.11.2025",
@@ -4478,21 +4493,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46459-ibge-90-anos-presidencias-do-ibge-e-do-tse-se-reunem-em-brasilia-para-fortalecer-a-democracia.html",
       "published_at": "2026-04-17T12:28:10+00:00",
       "collected_at": "2026-04-17T16:06:59.099157+00:00"
-    },
-    {
-      "id": "dc1a426a753f3a69",
-      "title": "IBGE celebra 90 anos com evento no Itamaraty e lançamento de publicações inéditas",
-      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) dará início às comemorações de seus 90 anos com um evento especial em Brasília, no próximo dia 4 de maio de 2026. A cerimônia, que conta com o apoio do Ministério das Relações Exteriores, marcará o lançamento das publicaçõe...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46457-ibge-celebra-90-anos-com-evento-no-itamaraty-e-lancamento-de-publicacoes-ineditas.html",
-      "published_at": "2026-04-17T10:56:18+00:00",
-      "collected_at": "2026-04-17T14:58:13.057295+00:00"
     }
   ]
 }
