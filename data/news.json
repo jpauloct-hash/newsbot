@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-17T03:05:56.127380+00:00",
+  "updated_at": "2026-12-17T10:49:22.542931+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "219ad26627cd570d",
+      "title": "ATA DA REUNIÃO DO COLEGIADO Nº 19 DE 21.07.2026",
+      "summary": "<p>Tipo: Ordinária</p> <p>Participantes:</p> <p><p><strong>&bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &ndash; PRESIDENTE</strong><br /> <strong> &bull; MARINA PALMA COPOLA &ndash; DIRETORA<sup> (1)</sup><br /> &bull; IGOR MUNIZ &ndash; DIRETOR</strong></p> <p><sup><em>(1) </...",
+      "category": "Mercado de Capitais",
+      "relevance": "media",
+      "keywords": [],
+      "source_id": "cvm_decisoes",
+      "source_name": "CVM — Decisões do Colegiado",
+      "url": "http://www.cvm.gov.br/decisoes/2026/20260721_R1.html",
+      "published_at": "2026-12-16T17:30:26+00:00",
+      "collected_at": "2026-12-17T10:49:19.664096+00:00"
+    },
     {
       "id": "f089f32bdc17d0e9",
       "title": "Mulheres gastaram 12 horas semanais a mais que os homens com trabalho doméstico e de cuidado em 2025",
@@ -4478,21 +4491,6 @@
       "url": "http://www.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html",
       "published_at": "2026-04-15T22:09:05+00:00",
       "collected_at": "2026-04-17T21:44:30.730294+00:00"
-    },
-    {
-      "id": "a5a47c02657d7b70",
-      "title": "IBGE 90 anos: Presidências do IBGE e do TSE se reúnem em Brasília para fortalecer a democracia",
-      "summary": "Presidente do IBGE, Marcio Pochmann, ao lado da Presidente do TSE, Cármen Lúcia. Foto: Reprodução/IBGE O presidente do Instituto Brasileiro de Geografia e Estatística (IBGE), professor Marcio Pochmann, reuniu-se, nesta quinta-feira (16/4), em Brasília, com a presidente do Tribuna...",
-      "category": "Operacional",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46459-ibge-90-anos-presidencias-do-ibge-e-do-tse-se-reunem-em-brasilia-para-fortalecer-a-democracia.html",
-      "published_at": "2026-04-17T12:28:10+00:00",
-      "collected_at": "2026-04-17T16:06:59.099157+00:00"
     }
   ]
 }
