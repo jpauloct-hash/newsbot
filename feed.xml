@@ -5,7 +5,23 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:16:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:48:31 +0000</lastBuildDate>
+    <item>
+      <title>O IPCA-15 é de 0,67% em dezembro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html</link>
+      <description>O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com este resultado, o IPCA-15 fechou o ano de 2026 com 5,08% de variação. O IPCA-E, que se constitui no IPCA-15 acumulado...</description>
+      <category>Politica Monetaria</category>
+      <guid>c36147008f117ee4</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prévia da inflação foi de 0,67% em dezembro</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html</link>
+      <description>Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com i...</description>
+      <category>Politica Monetaria</category>
+      <guid>f533d1ef1a953f35</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro</title>
       <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49154-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-25-de-dezembro.html</link>
@@ -389,22 +405,6 @@
       <category>Regulatorio</category>
       <guid>6df1cb0df7f4fd6a</guid>
       <pubDate>Tue, 17 Nov 2026 21:10:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>ATA DA REUNIÃO EXTRAORDINÁRIA DO COLEGIADO DE 16.11.2026</title>
-      <link>http://www.cvm.gov.br/decisoes/2026/20261116_R1.html</link>
-      <description>&lt;p&gt;Tipo: Extraordinária&lt;/p&gt; &lt;p&gt;Participantes:&lt;/p&gt; &lt;p&gt;&lt;p&gt;&lt;strong&gt;&amp;bull; OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO &amp;ndash; PRESIDENTE&lt;br /&gt; &amp;bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &amp;ndash; DIRETOR&lt;br /&gt; &amp;bull; MARINA PALMA COPOLA &amp;ndash; DIRETORA&lt;br /&gt; &amp;bull; IGOR MUNIZ &amp;ndash; D...</description>
-      <category>Mercado de Capitais</category>
-      <guid>cfc2c86ba5ad9d64</guid>
-      <pubDate>Mon, 16 Nov 2026 22:56:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>IBGE recebe homenagem pelos seus 90 anos na Assembleia Legislativa da Bahia</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48647-ibge-recebe-homenagem-pelos-seus-90-anos-na-assembleia-legislativa-da-bahia.html</link>
-      <description>A Assembleia Legislativa da Bahia (ALBA) realizou, nesta segunda-feira (16), uma sessão especial em homenagem aos 90 anos do Instituto Brasileiro de Geografia e Estatística (IBGE), celebrados em 29 de maio. A iniciativa foi proposta pelo deputado Zó (PCdoB), que também presidiu a...</description>
-      <category>Mercado de Capitais</category>
-      <guid>1505ed2258a42682</guid>
-      <pubDate>Mon, 16 Nov 2026 04:29:43 +0000</pubDate>
     </item>
   </channel>
 </rss>

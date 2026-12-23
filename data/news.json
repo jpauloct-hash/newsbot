@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-23T13:16:56.147893+00:00",
+  "updated_at": "2026-12-23T19:48:31.389514+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "c36147008f117ee4",
+      "title": "O IPCA-15 é de 0,67% em dezembro",
+      "summary": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com este resultado, o IPCA-15 fechou o ano de 2026 com 5,08% de variação. O IPCA-E, que se constitui no IPCA-15 acumulado...",
+      "category": "Politica Monetaria",
+      "relevance": "alta",
+      "keywords": [
+        "ipca",
+        "serviços"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "collected_at": "2026-12-23T19:48:27.307096+00:00"
+    },
+    {
+      "id": "f533d1ef1a953f35",
+      "title": "Prévia da inflação foi de 0,67% em dezembro",
+      "summary": "Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com i...",
+      "category": "Politica Monetaria",
+      "relevance": "alta",
+      "keywords": [
+        "ipca",
+        "ibge",
+        "serviços"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "collected_at": "2026-12-23T19:48:22.436684+00:00"
+    },
     {
       "id": "48537a43fa269149",
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
@@ -4462,36 +4495,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46465-ibge-promove-oficina-para-comunicadores-sobre-o-12-censo-agropecuario-florestal-e-aquicola.html",
       "published_at": "2026-04-22T02:01:01+00:00",
       "collected_at": "2026-04-22T19:17:22.267966+00:00"
-    },
-    {
-      "id": "4704957fad85df5b",
-      "title": "ATA DA REUNIÃO EXTRAORDINÁRIA DO COLEGIADO DE 20.04.2026",
-      "summary": "<p>Tipo: Extraordinária</p> <p>Participantes:</p> <p><p><strong>&bull; JOÃO CARLOS DE ANDRADE UZÊDA ACCIOLY &ndash; DIRETOR (PRESIDENTE INTERINO)</strong></p> <p><strong>&bull; MARINA PALMA COPOLA DE CARVALHO &ndash; DIRETORA</strong></p> <p><strong>&bull; THIAGO PAIVA CHAVES &nd...",
-      "category": "Regulatorio",
-      "relevance": "media",
-      "keywords": [
-        "cvm"
-      ],
-      "source_id": "cvm_decisoes",
-      "source_name": "CVM — Decisões do Colegiado",
-      "url": "http://www.cvm.gov.br/decisoes/2026/20260420_R1.html",
-      "published_at": "2026-04-21T00:50:15+00:00",
-      "collected_at": "2026-04-21T02:46:15.372282+00:00"
-    },
-    {
-      "id": "e17bd9334e9ca651",
-      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 20 a 24 de abril",
-      "summary": "Agenda IBGE traz a programação do instituto para a semana - Foto: Bel Corção/Brasil com S O Instituto Brasileiro de Geografia e Estatística (IBGE) disponibilizou hoje (20) a Agenda IBGE para a semana dos dias 20 a 24 de abril. A edição contempla as reuniões internas e externas, o...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46455-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-20-a-24-de-abril.html",
-      "published_at": "2026-04-20T09:00:00+00:00",
-      "collected_at": "2026-04-20T12:06:25.030952+00:00"
     }
   ]
 }
