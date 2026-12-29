@@ -5,7 +5,15 @@
     <link>https://jpauloct-hash.github.io/newsbot</link>
     <description>Resumos de notícias financeiras gerados por IA</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:31:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:35:03 +0000</lastBuildDate>
+    <item>
+      <title>Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica</title>
+      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html</link>
+      <description>População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao ...</description>
+      <category>Mercado de Capitais</category>
+      <guid>f5d07db836c6c969</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ATA DA REUNIÃO DO COLEGIADO Nº 21 DE 04.08.2026</title>
       <link>http://www.cvm.gov.br/decisoes/2026/20260804_R1.html</link>
@@ -396,14 +404,6 @@
       <description>A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual em comparação com o 2º trimestre de 2026 (5,4%) e recuo de 0,4 ponto percentual frente ao 3º trimestre de 2025 (5,6%). Frente ao trimestre imediatamente anterior, a taxa de de...</description>
       <category>Internacional</category>
       <guid>23974fb63ebb093b</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Desocupação cai em oito estados e fica estável em 18 no terceiro trimestre</title>
-      <link>http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48658-desocupacao-cai-em-oito-estados-e-fica-estavel-em-18-no-terceiro-trimestre.html</link>
-      <description>Pernambuco, Amapá, Sergipe e Bahia registraram as maiores taxas de desocupação - Foto: Ari Dias/AEN A taxa de desocupação do país, no terceiro trimestre (5,2%), registrou redução de 0,2 ponto percentual em comparação com o trimestre anterior (5,4%) e recuo de 0,4 ponto percentual...</description>
-      <category>Internacional</category>
-      <guid>34d9d007a3c3fc95</guid>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>

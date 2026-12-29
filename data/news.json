@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T10:31:48.682344+00:00",
+  "updated_at": "2026-12-29T18:35:03.046943+00:00",
   "total": 300,
   "items": [
+    {
+      "id": "f5d07db836c6c969",
+      "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+      "summary": "População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao ...",
+      "category": "Mercado de Capitais",
+      "relevance": "media",
+      "keywords": [
+        "ibge"
+      ],
+      "source_id": "ibge_noticias",
+      "source_name": "IBGE — Agência de Notícias",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "collected_at": "2026-12-29T18:34:59.445462+00:00"
+    },
     {
       "id": "1894676c742fd308",
       "title": "ATA DA REUNIÃO DO COLEGIADO Nº 21 DE 04.08.2026",
@@ -4478,21 +4493,6 @@
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46475-ibge-e-onu-habitat-realizam-webinarios-sobre-dados-em-favelas-e-assentamentos-informais.html",
       "published_at": "2026-04-24T11:25:09+00:00",
       "collected_at": "2026-04-24T16:06:12.924075+00:00"
-    },
-    {
-      "id": "fcac918186c4ad9c",
-      "title": "IBGE realiza oficina inédita para comunicadores que atuam na área agropecuária",
-      "summary": "A atividade integra o processo de mobilização para a 2ª Prova-Piloto da operação - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) realizará, no dia 5 de maio, a oficina “12º Censo Agropecuário, Florestal e Aquícola: Comunicação, Mobilização e Qualidade da I...",
-      "category": "Mercado de Capitais",
-      "relevance": "media",
-      "keywords": [
-        "ibge"
-      ],
-      "source_id": "ibge_noticias",
-      "source_name": "IBGE — Agência de Notícias",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/46465-ibge-realiza-oficina-inedita-para-comunicadores-que-atuam-na-area-agropecuaria.html",
-      "published_at": "2026-04-22T02:01:01+00:00",
-      "collected_at": "2026-04-24T14:00:47.427149+00:00"
     }
   ]
 }
